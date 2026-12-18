@@ -1,0 +1,29 @@
+{
+  "seed": 7,
+  "reprojection_gate_px": 10.0,
+  "registered_views": 5,
+  "points": 3283,
+  "bundle_adjustment": [
+    {
+      "views": 3,
+      "points": 1117,
+      "observations": 2346,
+      "before_rmse_px": 2.005778026523849,
+      "after_rmse_px": 1.8221302196647244
+    },
+    {
+      "views": 4,
+      "points": 2493,
+      "observations": 5548,
+      "before_rmse_px": 1.5106341841473414,
+      "after_rmse_px": 1.5054726694300624
+    },
+    {
+      "views": 5,
+      "points": 3283,
+      "observations": 7695,
+      "before_rmse_px": 1.613228242792775,
+      "after_rmse_px": 1.6138103228033696
+    }
+  ]
+}
